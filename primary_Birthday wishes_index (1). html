@@ -1,0 +1,133 @@
+HTML
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Happy Birthday Naman ❤️</title>
+<style>
+body{
+margin:0;
+overflow:hidden;
+font-family:Arial,sans-serif;
+background:content://com.android.externalstorage.documents/tree/primary%3ABirthday%20wishes::primary:Birthday wishes/index. html
+align-items:center;
+height:100vh;
+text-align:center;
+color:#fff;
+}
+@keyframes bg{
+0%{background-position:0% 50%;}
+100%{background-position:100% 50%;}
+}
+.card{
+background:rgba(255,255,255,.15);
+backdrop-filter:blur(10px);
+padding:25px;
+border-radius:20px;
+width:90%;
+max-width:360px;
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+button{
+padding:14px 30px;
+border:none;
+border-radius:30px;
+font-size:18px;
+background:#ff4081;
+color:white;
+cursor:pointer;
+margin-top:20px;
+}
+#msg{
+display:none;
+animation:fade 1s;
+}
+@keyframes fade{
+from{opacity:0;transform:scale(.8);}
+to{opacity:1;transform:scale(1);}
+}
+.float{
+position:absolute;
+bottom:-50px;
+font-size:28px;
+animation:up linear infinite;
+}
+@keyframes up{
+0%{transform:translateY(0);}
+100%{transform:translateY(-120vh);}
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+
+<h1>🎂 Happy Birthday 🎂</h1>
+
+<h2>Naman Chauhan ❤️</h2>
+
+<p>A little surprise is waiting for you...</p>
+
+<button onclick="show()">🎁 Click Here</button>
+
+<div id="msg">
+
+<h2>🐻🎂🐻</h2>
+
+<h3>To my special person,<br>Happy Birthday! 🥳🎂</h3>
+
+<p>
+Wishing you a year filled with happiness, love, good health and success.<br><br>
+
+May every dream of yours come true.<br><br>
+
+Stay happy, keep smiling and enjoy your special day.<br><br>
+
+You deserve all the best. ❤️✨
+</p>
+
+<h3>— Your Best Friend,<br>Sri 💖</h3>
+
+</div>
+
+</div>
+
+<script>
+
+function show(){
+document.querySelector("button").style.display="none";
+document.getElementById("msg").style.display="block";
+confetti();
+}
+
+for(let i=0;i<20;i++){
+let b=document.createElement("div");
+b.className="float";
+b.innerHTML=Math.random()>0.5?"🎈":"❤️";
+b.style.left=Math.random()*100+"vw";
+b.style.animationDuration=(5+Math.random()*6)+"s";
+document.body.appendChild(b);
+}
+
+function confetti(){
+for(let i=0;i<80;i++){
+let c=document.createElement("div");
+c.innerHTML="🎊";
+c.style.position="absolute";
+c.style.left=Math.random()*100+"vw";
+c.style.top="-20px";
+c.style.fontSize="24px";
+c.style.transition="4s linear";
+document.body.appendChild(c);
+setTimeout(()=>{
+c.style.top="110vh";
+c.style.transform="rotate(720deg)";
+},50);
+}
+}
+
+</script>
+
+</body>
+</html>
